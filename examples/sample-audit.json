@@ -1,0 +1,71 @@
+{
+  "theme": {
+    "preset": "obsidian-editorial"
+  },
+  "meta": {
+    "projectName": "Demo Brand & UI Audit",
+    "sector": "Fintech / Banca Digital",
+    "deliverableType": "Propuesta de Marca + Pantallas App Móvil",
+    "objective": "Validar legibilidad, consistencia de identidad y usabilidad antes del lanzamiento comercial.",
+    "touchpoints": "App iOS/Android, Web Desktop, Presentación en proyector",
+    "audienceAges": "Adultos 41–60 y Seniors 60+",
+    "brandTone": "Sobria, confiable, clara y contemporánea",
+    "accessibilityTarget": "WCAG 2.2 AAA",
+    "scope": "1 vista de verificación",
+    "preparedBy": "Auditoría Identidad - UX/UI",
+    "date": "2026-11-27"
+  },
+  "summary": {
+    "globalScore": 76,
+    "verdict": "Base visual sólida; requiere ajustes críticos de contraste y tamaños táctiles para el segmento 45+.",
+    "pillars": [
+      { "name": "1. Identidad y Consistencia de Marca", "weight": "20%", "score": 86, "mainFinding": "Sistema visual coherente y diferenciable." },
+      { "name": "2. Composición, Retícula y Jerarquía", "weight": "15%", "score": 78, "mainFinding": "Buen uso de espacio negativo, revisar alineaciones secundarias." },
+      { "name": "3. Tipografía y Sistema Cromático", "weight": "15%", "score": 72, "mainFinding": "Subtítulos grises pierden fuerza en pantallas con brillo ambiental." },
+      { "name": "4. Usabilidad, UI y Leyes de UX", "weight": "20%", "score": 74, "mainFinding": "Acciones secundarias compiten con el CTA principal." },
+      { "name": "5. Accesibilidad y Adecuación Etaria", "weight": "20%", "score": 66, "mainFinding": "Contraste <4.5:1 en textos auxiliares para usuarios 60+." },
+      { "name": "6. Preparación para Producción / Soporte", "weight": "10%", "score": 84, "mainFinding": "Safe areas respetadas; validar reducción mínima del isotipo." }
+    ]
+  },
+  "audienceDiagnosis": {
+    "perceptualAlignment": "La dirección minimalista proyecta seriedad y solvencia financiera acorde al tono sobrio esperado por adultos 41–60+.",
+    "ergonomics": "Para usuarios con presbicia inicial o avanzada (45–60+), el uso de pesos finos y grises suaves eleva la fatiga lectora. Se recomienda mínimo 18px en cuerpo móvil y botones >=48px.",
+    "mediumReadiness": "En pantallas de alta densidad funciona bien, pero en proyección de sala o exteriores con sol los tonos grises secundarios perderán contraste."
+  },
+  "slides": [
+    {
+      "label": "Pantalla 01",
+      "title": "Inicio y Resumen de Saldo",
+      "status": "Con observaciones",
+      "strengths": ["Jerarquía clara del saldo principal", "Aire visual limpio (35% espacio negativo)"],
+      "findings": [
+        {
+          "id": "S01-01",
+          "severity": "CRÍTICO",
+          "pillar": "Accesibilidad / Color",
+          "evidence": "Etiquetas de fecha y subtítulos en #9CA3AF sobre fondo #FFFFFF.",
+          "law": "WCAG 2.2 SC 1.4.3 (Contraste <4.5:1) + Ley Figura-Fondo",
+          "impact": "Dificulta lectura en adultos 45+ y bajo luz solar directa.",
+          "fix": "Oscurecer a #4B5563 o superior (contraste >=7:1) y usar peso Regular 400 en 16–18px."
+        },
+        {
+          "id": "S01-02",
+          "severity": "ALTO",
+          "pillar": "UI / Ergonomía",
+          "evidence": "Botón 'Transferir' y 'Ver historial' con idéntico peso visual y relleno.",
+          "law": "Efecto Von Restorff + Ley de Hick-Hyman",
+          "impact": "Aumenta el tiempo de decisión en la acción principal de la pantalla.",
+          "fix": "Mantener 'Transferir' como CTA primario sólido y convertir 'Ver historial' en botón secundario outline o enlace."
+        }
+      ]
+    }
+  ],
+  "systemicPatterns": [
+    { "title": "Token de texto secundario demasiado claro", "description": "Afecta a subtítulos, ayudas de formulario y etiquetas en todo el sistema." }
+  ],
+  "roadmap": {
+    "p0": ["[S01-01] Actualizar token de texto secundario a contraste WCAG AAA (>=7:1)."],
+    "p1": ["[S01-02] Jerarquizar CTAs primarios vs. secundarios en todas las vistas clave."],
+    "p2": ["Validar versión monocroma del isotipo a 16x16px para favicon y notificaciones."]
+  }
+}
