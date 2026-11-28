@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 122" fill="none" role="img" aria-label="Design Audit">
+  <!-- Upper-left chamfered polygon -->
+  <path fill="#F5F5F4" d="M 10 10 H 80 V 30 L 24 86 H 0 V 20 Z"/>
+  <!-- Lower-right 180-degree symmetric chamfered polygon -->
+  <path fill="#F5F5F4" d="M 100 112 H 30 V 92 L 86 36 H 110 V 102 Z"/>
+  <!-- Wordmark -->
+  <text x="148" y="75" fill="#F5F5F4"
+        font-family="'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif"
+        font-size="41" font-weight="700" letter-spacing="1.4">DESIGN AUDIT</text>
+</svg>

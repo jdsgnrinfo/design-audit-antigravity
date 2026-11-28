@@ -1,4 +1,10 @@
-# Design Audit & PDF Report — Antigravity Skills
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
+    <img alt="Design Audit" src="./assets/logo-light.svg" width="320" />
+  </picture>
+</p>
 
 Conjunto de skills globales para **Google Antigravity** diseñadas bajo criterio de **Diseñador Senior UI/UX, Diseño Gráfico e Identidad de Marca** para auditar presentaciones en PDF, decks, manuales de marca, pantallas Web/App y piezas gráficas, generando automáticamente un **reporte entregable en PDF horizontal (A4 Landscape), formal y minimalista**.
 
@@ -64,6 +70,9 @@ cp -r ./skills/design-pdf-report ~/.gemini/config/skills/
 
 ```text
 design-audit-antigravity/
+├── assets/
+│   ├── logo-dark.svg
+│   └── logo-light.svg
 ├── examples/
 │   ├── sample-audit.json
 │   └── sample-audit-report.pdf
